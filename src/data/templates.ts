@@ -1,0 +1,173 @@
+import { QuickTemplate } from '../types';
+
+export const QUICK_TEMPLATES: QuickTemplate[] = [
+  {
+    id: 'magical-story',
+    title: 'Magical Story',
+    emoji: '🧙',
+    category: 'Fantasy',
+    style: 'Magical',
+    tone: 'Mysterious',
+    ending: 'Inspirational Ending 🌟',
+    hookStyle: 'Mystery',
+    length: '60 seconds',
+    description: 'Enchanting tales with ancient artifacts, magical creatures, and glowing realms.',
+    sampleIdea: 'An antique clockmaker finds a pocket watch that freezes everything in the room except shadows.'
+  },
+  {
+    id: 'horror-story',
+    title: 'Horror Story',
+    emoji: '👻',
+    category: 'Horror',
+    style: 'Dark',
+    tone: 'Scary',
+    ending: 'Cliffhanger 😱',
+    hookStyle: 'Shocking Statement',
+    length: '45 seconds',
+    description: 'Chilling paranormal encounters, eerie mysteries, and jump-scare pacing.',
+    sampleIdea: 'A smart baby monitor starts whispering names of people who died in the house 80 years ago.'
+  },
+  {
+    id: 'motivation',
+    title: 'Motivation',
+    emoji: '💪',
+    category: 'Motivation',
+    style: 'Cinematic',
+    tone: 'Inspirational',
+    ending: 'Inspirational Ending 🌟',
+    hookStyle: 'Emotional',
+    length: '60 seconds',
+    description: 'High-energy, relentless discipline, and overcoming impossible odds.',
+    sampleIdea: 'Why 99% of people quit in the dark, and what happens the exact second you refuse to fold.'
+  },
+  {
+    id: 'romance',
+    title: 'Romance',
+    emoji: '❤️',
+    category: 'Romance',
+    style: 'Dreamy',
+    tone: 'Romantic',
+    ending: 'Happy Ending 😊',
+    hookStyle: 'Emotional',
+    length: '45 seconds',
+    description: 'Heartwarming serendipity, missed connections, and timeless love.',
+    sampleIdea: 'Two strangers accidentally swap identical leather notebooks on a rainy subway in Kyoto.'
+  },
+  {
+    id: 'comedy',
+    title: 'Comedy',
+    emoji: '😂',
+    category: 'Comedy',
+    style: 'Funny',
+    tone: 'Funny',
+    ending: 'Unexpected Plot Twist 🤯',
+    hookStyle: 'Funny',
+    length: '30 seconds',
+    description: 'Relatable awkward moments, rapid banter, and hilarious reversals.',
+    sampleIdea: 'Trying to look cool in front of your gym crush while getting stuck in a Pilates machine.'
+  },
+  {
+    id: 'educational',
+    title: 'Educational',
+    emoji: '🧠',
+    category: 'Educational',
+    style: 'Fast-paced',
+    tone: 'Professional',
+    ending: 'Open Ending ❓',
+    hookStyle: 'Question',
+    length: '60 seconds',
+    description: 'Fascinating science facts, psychology tricks, and history deep-dives.',
+    sampleIdea: 'What actually happens to your brain during the first 10 minutes without sleep?'
+  },
+  {
+    id: 'kids-story',
+    title: 'Kids Story',
+    emoji: '🦕',
+    category: 'Kids',
+    style: 'Pixar-style',
+    tone: 'Happy',
+    ending: 'Happy Ending 😊',
+    hookStyle: 'Story Begins Immediately',
+    length: '45 seconds',
+    description: 'Playful adventures with talking animals, colorful worlds, and moral lessons.',
+    sampleIdea: 'A lonely boy discovers a tiny magical dinosaur hiding inside his hollow garden oak tree.'
+  },
+  {
+    id: 'plot-twist',
+    title: 'Plot Twist Story',
+    emoji: '🤯',
+    category: 'Mystery',
+    style: 'Dramatic',
+    tone: 'Suspenseful',
+    ending: 'Unexpected Plot Twist 🤯',
+    hookStyle: 'Wait Until You See What Happens...',
+    length: '60 seconds',
+    description: 'Stories that lead viewers down one path before flipping everything upside down.',
+    sampleIdea: 'A detective solves a cold murder case only to realize the prime suspect is their own past self.'
+  },
+  {
+    id: 'mystery',
+    title: 'Mystery',
+    emoji: '🔍',
+    category: 'Mystery',
+    style: 'Dark',
+    tone: 'Mysterious',
+    ending: 'Cliffhanger 😱',
+    hookStyle: 'Question',
+    length: '60 seconds',
+    description: 'Unsolved riddles, vanished ships, deep sea secrets, and cryptic clues.',
+    sampleIdea: 'A lighthouse keeper receives a morse code SOS from an island that sank 200 years ago.'
+  },
+  {
+    id: 'sci-fi',
+    title: 'Sci-Fi',
+    emoji: '🚀',
+    category: 'Sci-Fi',
+    style: 'Cinematic',
+    tone: 'Epic',
+    ending: 'Open Ending ❓',
+    hookStyle: 'Shocking Statement',
+    length: '60 seconds',
+    description: 'Futuristic AI, cyberpunk megacities, interstellar signals, and quantum anomalies.',
+    sampleIdea: 'In 2089, humanity intercepts an alien transmission containing a human voice reciting our DNA sequence.'
+  },
+  {
+    id: 'success-story',
+    title: 'Success Story',
+    emoji: '🏆',
+    category: 'Story',
+    style: 'Realistic',
+    tone: 'Inspirational',
+    ending: 'Happy Ending 😊',
+    hookStyle: 'Shocking Statement',
+    length: '60 seconds',
+    description: 'Rags to riches, revolutionary inventions, and defying naysayers.',
+    sampleIdea: 'How a broke college dropout built a $100M empire out of a tiny basement garage.'
+  },
+  {
+    id: 'emotional-story',
+    title: 'Emotional Story',
+    emoji: '😢',
+    category: 'Emotional',
+    style: 'Emotional',
+    tone: 'Sad',
+    ending: 'Inspirational Ending 🌟',
+    hookStyle: 'Emotional',
+    length: '45 seconds',
+    description: 'Heart-tugging moments of sacrifice, forgiveness, and human kindness.',
+    sampleIdea: 'An elderly street musician plays a violin every day waiting for a son who promised to return.'
+  }
+];
+
+export const SURPRISE_IDEAS = [
+  'A lonely boy discovers a magical neon baby dinosaur inside a hollow redwood tree at twilight.',
+  'An astronaut stranded on Mars finds a working analog cassette player playing 80s synthwave music.',
+  'A deep-sea submersible pilot turns on high-beam headlights and witnesses an underwater ancient neon city.',
+  'A barista discovers that writing secret compliments on coffee cups alters customer destinies for 24 hours.',
+  'A museum night guard realizes that famous historical paintings whisper warnings when the lights turn off.',
+  'An abandoned robot in an overgrown overgrown ruins learns how to care for the last surviving monarch butterfly.',
+  'A master chef enters a cooking competition where ingredients are actual human memories.',
+  'A time traveler is caught in a loop where every choice costs them 1 year of their childhood memories.',
+  'Why the richest 0.01% are secretly buying underground bunkers in New Zealand right now.',
+  'A street dog in Istanbul guides a lost tourist to the exact spot where the tourist lost their wedding ring.'
+];

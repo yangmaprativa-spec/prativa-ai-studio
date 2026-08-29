@@ -1,0 +1,6 @@
+{
+  "name": "Prativa AI Studio",
+  "description": "AI Short Video Script Generator - Turn ideas into viral hooks, scripts, scenes, voiceovers, captions, and AI video prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
